@@ -65,6 +65,7 @@
 │   ├── 19-testing-and-acceptance.md
 │   ├── 20-roadmap-and-phases.md
 │   ├── 21-blueprint-to-product-mapping.md
+│   ├── 22-repo-analysis-and-improvements.md
 │   ├── prompts
 │   │   ├── prompt-contract.md
 │   │   └── prompt-versioning.md
